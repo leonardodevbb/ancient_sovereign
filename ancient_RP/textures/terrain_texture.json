@@ -1,0 +1,16 @@
+{
+  "texture_data": {
+    "acs:ginseng_crop_0": {
+      "textures": "textures/blocks/crops/ginseng_crop_0"
+    },
+    "acs:ginseng_crop_1": {
+      "textures": "textures/blocks/crops/ginseng_crop_1"
+    },
+    "acs:ginseng_crop_2": {
+      "textures": "textures/blocks/crops/ginseng_crop_2"
+    },
+    "acs:ginseng_crop_3": {
+      "textures": "textures/blocks/crops/ginseng_crop_3"
+    }
+  }
+}

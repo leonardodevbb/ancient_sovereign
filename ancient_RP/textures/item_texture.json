@@ -1,0 +1,12 @@
+{
+	"resource_pack_name": "Ancient Sovereign",
+	"texture_name": "atlas.items",
+	"texture_data": {
+		"acs:ginseng": {
+			"textures": "textures/items/herbs/ginseng"
+		},
+		"acs:ginseng_seeds": {
+			"textures": "textures/items/herbs/seeds/ginseng_seeds"
+		}
+	}
+}

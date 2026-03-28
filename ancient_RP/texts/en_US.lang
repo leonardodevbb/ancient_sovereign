@@ -1,0 +1,9 @@
+pack.name=Ancient Sovereign RP
+pack.description=An add-on based on the work The Ancient Sovereign
+
+item.spawn_egg.entity.acs:bullies.name=Spawn Bullies Spawn
+entity.acs:bullies.name=Bullies Spawn
+
+tile.acs:ginseng_crop.name=Ginseng Crop
+item.acs:ginseng=Ginseng
+item.acs:ginseng_seeds=Ginseng Seeds

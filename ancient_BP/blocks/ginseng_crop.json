@@ -1,0 +1,180 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:block": {
+    "description": {
+      "identifier": "acs:ginseng_crop",
+      "states": {
+        "acs:growth": {
+          "values": { "min": 0, "max": 7 }
+        }
+      }
+    },
+    "components": {
+      "tag:minecraft:crop": {},
+      "minecraft:collision_box": false,
+      "acs:crop_growth": {
+        "growth_state": "acs:growth",
+        "max_growth": 7,
+        "min_light_level": 9,
+        "farmland_search_range": 1,
+        "farmland_speed_modifier": 3,
+        "farmland_moisture_speed_modifier": 2,
+        "neighboring_farmland_speed_multiplier": 0.25,
+        "crowding_speed_multiplier": 0.5,
+        "growth_on_fertilize": [2, 5]
+      },
+      "minecraft:destruction_particles": {
+        "particle_count": 48
+      },
+      "minecraft:geometry": "geometry.custom_crop",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "acs:ginseng_crop_0",
+          "render_method": "alpha_test_single_sided",
+          "ambient_occlusion": false,
+          "face_dimming": false
+        }
+      },
+      "minecraft:placement_filter": {
+        "conditions": [
+          {
+            "allowed_faces": ["up"],
+            "block_filter": ["minecraft:farmland"]
+          }
+        ]
+      },
+      "minecraft:precipitation_interactions": {
+        "precipitation_behavior": "none"
+      },
+      "minecraft:liquid_detection": {
+        "detection_rules": [
+          {
+            "liquid_type": "water",
+            "on_liquid_touches": "popped"
+          }
+        ]
+      },
+      "minecraft:movable": {
+        "movement_type": "popped"
+      },
+      "minecraft:connection_rule": {
+        "accepts_connections_from": "none"
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('acs:growth') < 7",
+        "components": {
+          "minecraft:loot": "loot_tables/crops/ginseng_crop_young.json"
+        }
+      },
+      {
+        "condition": "q.block_state('acs:growth') == 0",
+        "components": {
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 1.6, 16]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('acs:growth') == 1",
+        "components": {
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 3.2, 16]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('acs:growth') >= 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "acs:ginseng_crop_1",
+              "render_method": "alpha_test_single_sided",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('acs:growth') == 2",
+        "components": {
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 4.8, 16]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('acs:growth') == 3",
+        "components": {
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 6.4, 16]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('acs:growth') >= 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "acs:ginseng_crop_2",
+              "render_method": "alpha_test_single_sided",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('acs:growth') == 4",
+        "components": {
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 8, 16]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('acs:growth') == 5",
+        "components": {
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 9.6, 16]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('acs:growth') == 6",
+        "components": {
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 11.2, 16]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('acs:growth') == 7",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "acs:ginseng_crop_3",
+              "render_method": "alpha_test_single_sided",
+              "ambient_occlusion": false,
+              "face_dimming": false
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [-8, 0, -8],
+            "size": [16, 12.8, 16]
+          },
+          "minecraft:loot": "loot_tables/crops/ginseng_crop_mature.json"
+        }
+      }
+    ]
+  }
+}

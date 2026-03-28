@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "pack.name",
+    "description": "pack.description",
+    "min_engine_version": [1, 21, 0],
+    "version": [1, 1, 0],
+    "uuid": "6d8e7e26-2a45-4e8c-827d-c3a332bf64c4"
+  },
+  "metadata": {
+    "authors": ["UnknownMaker"],
+    "product_type": "addon"
+  },
+  "modules": [
+    {
+      "type": "script",
+      "entry": "scripts/main.js",
+      "language": "javascript",
+      "uuid": "13b779b4-d8fb-4c33-b46c-38277a5d63ea",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.6.0"
+    }
+  ]
+}

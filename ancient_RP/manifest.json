@@ -1,0 +1,27 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "pack.name",
+    "description": "pack.description",
+    "min_engine_version": [1, 21, 0],
+    "version": [1, 1, 0],
+    "uuid": "ba2c842b-05c5-433a-9d53-c77ef77e55c7"
+  },
+  "metadata": {
+    "authors": ["UnknownMakers"],
+    "product_type": "addon"
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "4baaed46-540e-494d-8fda-e60e29f52137",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "7a07ce64-f280-4c6a-af70-6065c7687103",
+      "version": [1, 0, 0]
+    }
+  ]
+}

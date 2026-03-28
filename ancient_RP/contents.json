@@ -1,0 +1,49 @@
+{
+  "content": [
+    {
+      "path": "blocks.json"
+    },
+    {
+      "path": "manifest.json"
+    },
+    {
+      "path": "models/blocks/custom_crop.geo.json"
+    },
+    {
+      "path": "pack_icon.png"
+    },
+    {
+      "path": "texts/en_US.lang"
+    },
+    {
+      "path": "texts/languages.json"
+    },
+    {
+      "path": "textures/item_texture.json"
+    },
+    {
+      "path": "textures/terrain_texture.json"
+    },
+    {
+      "path": "textures/textures_list.json"
+    },
+    {
+      "path": "textures/blocks/crops/ginseng_crop_0.png"
+    },
+    {
+      "path": "textures/blocks/crops/ginseng_crop_1.png"
+    },
+    {
+      "path": "textures/blocks/crops/ginseng_crop_2.png"
+    },
+    {
+      "path": "textures/blocks/crops/ginseng_crop_3.png"
+    },
+    {
+      "path": "textures/items/herbs/ginseng.png"
+    },
+    {
+      "path": "textures/items/herbs/seeds/ginseng_seeds.png"
+    }
+  ]
+}
